@@ -1,4 +1,4 @@
-# Internship assignment template
+# Assignment template
 This is the template that can be used to create the assignment. It is based on a DDEV environment and the use of the Symfony framework.
 
 ## Windows
